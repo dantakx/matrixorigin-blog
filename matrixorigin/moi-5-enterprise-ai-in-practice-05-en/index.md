@@ -1,0 +1,76 @@
+---
+title: "Enterprise AI in Practice (05): Put AI on a 24/7 Shift—Scheduled Autonomous Tasks and One-Click WebApp Publishing"
+author: MatrixOrigin
+description: 'Article 5 of the Enterprise AI in Practice series: a live walkthrough of MOI Automation and one-click WebApp publishing, showing how AI runs an 8:30 AM VIP churn risk patrol, generates executive briefings, and makes expert agents available company-wide.'
+tags: ["Technical Insights"]
+keywords: ["MOI 5.0", "Automation", "Scheduled Tasks", "WebApp", "Enterprise AI"]
+date: "2026-12-07T17:00:00+08:00"
+publishTime: "2026-12-07T17:00:00+08:00"
+image:
+  "1": "/images/blog-covers/technical.png"
+  "235": "/images/blog-covers/technical.png"
+lang: en
+status: published
+translations:
+  zh: moi-5-enterprise-ai-in-practice-05
+---
+
+**Series Guide | Part 1: Getting Started & Core Capabilities (Articles 01–06)**
+
+**Previously & What's New**: In Article 04, we explored MOI's cloud sandboxes and self-hosted runtimes, watching AI safely crunch data and score churn risk across 2,000 customers. Yet if someone still has to open a chat box, type a prompt, and wait for an answer every single time, AI remains a passive tool that only moves when pushed. Today, we unlock a major leap in enterprise productivity: **teaching AI to clock in automatically every morning and publishing expert agents as one-click WebApps for the entire organization.**
+
+## 1. From Human-Driven Prompts to Autonomous Operations
+
+Many organizations notice a familiar pattern after rolling out AI: enthusiasm spikes in week one with dozens of daily queries, then real-world workloads pile up, people forget to ask, and carefully crafted AI specialists sit idle gathering digital dust.
+
+The lesson is clear: **productivity that depends on humans remembering to chat rarely scales into dependable operations.** Truly valuable enterprise AI behaves like a seasoned chief of staff—without anyone nudging it, **it wakes up on schedule, pulls the latest numbers, flags critical risks, and places a finished briefing on your desk before your first meeting.**
+
+In MOI, **Automation** (scheduled autonomous tasks) and **One-Click WebApp Publishing** are the twin engines that turn individual prototypes into always-on company services.
+
+## 2. Live Walkthrough: Putting Your AI Specialist on an 8:30 AM Daily Shift
+
+<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1qJyUzfEi3&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="Enterprise AI in Practice 05 | Autonomous Scheduling and WebApp Publishing"></iframe>
+
+In the demo video, we take the **Enterprise Customer Success Advisor** we built earlier and put it on fully unattended autopilot:
+
+### 1. Setting AI's Alarm Clock: Automated Daily VIP Churn Patrols
+
+Opening **Automation** from the left sidebar reveals an overview of upcoming scheduled runs at the top and all active automation rules below.
+
+We inspect a live production job—**`Daily_VIP_Churn_Risk_Digest`**—bound directly to our Customer Success Advisor with a crisp daily cadence:
+
+**Wakes up automatically every morning at 8:30 AM**;
+
+Queries the live churn_dashboard_en.vip_risk_scores table in the database;
+
+Filters out every VIP account sitting in the **Critical** risk tier;
+
+**Generates an executive-ready daily risk digest with zero human intervention**.
+
+Clicking **Create** in the top-right corner lets business users configure schedules as intuitively as setting a phone alarm—supporting daily, weekly, or flexible custom intervals via standard **Cron** expressions (such as every Monday, Wednesday, and Friday at 9:00 AM). Any agent in the workspace can be assigned to an automated shift in seconds.
+
+![1.png](./images/1.png)
+
+*Figure 1 | MOI Autonomous Scheduling center running Daily_VIP_Churn_Risk_Digest at 08:30 daily.*
+
+## 3. One-Click WebApp Publishing & Executive-Grade Delivery
+
+Once a specialist agent is running smoothly, the next question is adoption: how do you roll it out to dozens of sales reps and customer success managers without provisioning backend console access or running training workshops for everyone?
+
+### 1. Share a Link, Zero Onboarding Required
+
+Think of a MOI **WebApp** as a **standalone, browser-ready mini-app for your AI specialist**. Returning to the Agent roster and opening **Enterprise Customer Success Advisor**, we see that MOI has automatically generated a **dedicated WebApp share link**.
+
+Administrators simply drop that link into a Sales or Customer Success team channel. Frontline staff open it in any browser and start interacting immediately—**no admin permissions, no workspace clutter, and zero backend configuration**. Behind the scenes, the WebApp remains locked to the *2026 Renewal Playbook* Knowledge Base, guaranteeing consistent, compliant guidance for every employee.
+
+### 2. Automated Output That Passes Executive Scrutiny
+
+The demo wraps up by inspecting a real output generated by this automated pipeline for **Apex Precision Manufacturing**. The result is the exact same rigorous four-section **Renewal Action Brief**—complete with P1 escalation countdowns, VP discount approval guardrails, and clickable policy citation cards at the bottom. **Even before leadership finishes their morning commute, the day's top risks and recovery plans are already waiting.**
+
+## 4. Key Business Takeaways
+
+**24/7 Autonomous Execution**: Scheduled automation empowers AI to query data, detect anomalies, and deliver daily briefings on autopilot—freeing teams from repetitive manual checks.
+
+**Zero-Friction Company-Wide Rollout**: One-click WebApp links let frontline employees use expert agents straight from any browser without exposing workspace controls.
+
+**Consistent Quality at Scale**: Both scheduled digests and frontline WebApp conversations remain governed by enterprise Knowledge Bases and SOP rules.
