@@ -23,7 +23,7 @@ Welcome to Part 2 of *Enterprise AI in Practice*! In Part 1 (Articles 01–06), 
 
 ## 1. Goodbye "Black-Box Uploads": Turning Dense Handbooks into 11 Controllable Knowledge Cards
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1UByUz2EzK&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="Enterprise AI in Practice 07 | Eliminating AI Hallucinations with a Controllable Knowledge Base"></iframe>
+::html-demo{src="./images/1.html" height="480" title="Enterprise AI in Practice 07 | Eliminating AI Hallucinations with a Controllable Knowledge Base"}
 
 When traditional RAG tools ingest a policy manual, they swallow it whole into an opaque vector store. Business teams have no visibility into which paragraph the AI retrieved, how it interpreted edge cases, or whether an expired promotion is still poisoning live answers.
 

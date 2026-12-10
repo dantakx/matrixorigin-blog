@@ -29,7 +29,7 @@ In MOI, **Automation** (scheduled autonomous tasks) and **One-Click WebApp Publi
 
 ## 2. Live Walkthrough: Putting Your AI Specialist on an 8:30 AM Daily Shift
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1qJyUzfEi3&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="Enterprise AI in Practice 05 | Autonomous Scheduling and WebApp Publishing"></iframe>
+::html-demo{src="./images/1.html" height="480" title="Enterprise AI in Practice 05 | Autonomous Scheduling and WebApp Publishing"}
 
 In the demo video, we take the **Enterprise Customer Success Advisor** we built earlier and put it on fully unattended autopilot:
 

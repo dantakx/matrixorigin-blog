@@ -29,7 +29,7 @@ translations:
 
 ## 二、视频实景拆解：三步让 AI 融入你的全套办公生态
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1RbyDzhEdw&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="企业级 AI 落地实战 03｜一键打通企微飞书 GitHub 与开放 MCP 工具"></iframe>
+::html-demo{src="./images/1.html" height="480" title="企业级 AI 落地实战 03｜一键打通企微飞书 GitHub 与开放 MCP 工具"}
 
 在视频中，我们打开了 MOI 的 **Connectors, Channels, and Tools（连接器、渠道与工具中心）**，逐一演示了 AI 是如何“长出手脚”的：
 

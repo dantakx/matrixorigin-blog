@@ -35,7 +35,7 @@ Put simply, **traditional AI chat tools act like consultants with a voice, no ha
 
 ## 2. Live Walkthrough: Inside the MOI Super Agent Workspace
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1vsyUzxEzN&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="Enterprise AI in Practice 01 | Meet the MOI Super Agent"></iframe>
+::html-demo{src="./images/1.html" height="480" title="Enterprise AI in Practice 01 | Meet the MOI Super Agent"}
 
 In the accompanying demo video, we open the live MOI interface for a guided tour of this modern digital workspace:
 

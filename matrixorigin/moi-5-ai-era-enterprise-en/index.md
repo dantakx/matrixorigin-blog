@@ -55,7 +55,7 @@ This mechanism changes how AI is used. AI does not need to reason from scratch f
 
 ## 04  From a Single Business Request to a Complete Machine Learning System
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1EfyUzAEdi&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="Build an Enterprise ML Model and Native BI Dashboard in One Sentence"></iframe>
+::html-demo{src="./images/1.html" height="480" title="Build an Enterprise ML Model and Native BI Dashboard in One Sentence"}
 
 
 Consider predictive maintenance in manufacturing. Suppose an enterprise has three years of equipment operating data, sensor data, and maintenance records, and wants to identify potential failures in advance. Traditionally, this would be a cross-functional project involving data engineering, machine learning, application development, and operations. With the MOI architecture, the enterprise can start from the business objective and use AI throughout the process—from exploration to workflow construction.

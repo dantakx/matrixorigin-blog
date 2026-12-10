@@ -55,7 +55,7 @@ MOI 将二者结合起来：智能体可以分析数据、试验方法、生成�
 
 ## 04  从一句业务需求，到一整套机器学习系统
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1hJy6zoEjD&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="一句话创建企业级机器学习模型"></iframe>
+::html-demo{src="./images/1.html" height="480" title="一句话创建企业级机器学习模型"}
 
 
 以制造企业的预测性维护为例。假设企业拥有三年的设备运行数据、传感器数据和维修记录，希望提前识别潜在故障。传统上，这是一个涉及数据工程、机器学习、应用开发和运维的综合项目；在 MOI 的架构下，企业可以从业务目标出发，让 AI 参与完成从探索到流程构建的一系列工作。

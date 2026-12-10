@@ -31,7 +31,7 @@ translations:
 
 ## 一、告别“黑盒喂文档”：把厚手册拆成 11 张可控的“活页知识卡片”
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1EHyDzTEfk&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="企业级 AI 落地实战 07｜用可控知识库彻底消除 AI 幻觉"></iframe>
+::html-demo{src="./images/1.html" height="480" title="企业级 AI 落地实战 07｜用可控知识库彻底消除 AI 幻觉"}
 
 在 MOI 的数据知识库中，我们打开了正在生产环境运行的 global_saas_renewal_playbook 知识库，里面已经导入了公司的《2026 企业级 SaaS 销售与续费手册》（Enterprise_SaaS_Sales_and_Renewal_Playbook_2026.md）。
 
