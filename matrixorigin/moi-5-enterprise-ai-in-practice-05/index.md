@@ -29,7 +29,7 @@ translations:
 
 ## 二、视频实景拆解：看 AI 如何每天 8:30 准时自动上班
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1FJyDzBEjh&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="企业级 AI 落地实战 05｜定时巡检任务与一键分享 WebApp"></iframe>
+::html-demo{src="./images/1.html" height="480" title="企业级 AI 落地实战 05｜定时巡检任务与一键分享 WebApp"}
 
 在视频中，我们继续沿用前面建好的 **Enterprise Customer Success Advisor（企业级客户成功顾问）**，演示了它如何彻底实现“无人值守”：
 

@@ -29,7 +29,7 @@ Inside MOI's Resource Center, **built-in Connectors** (which are being unified w
 
 ## 2. Live Walkthrough: Plugging AI into Your Workplace Ecosystem
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1z7yUzcEKq&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="Enterprise AI in Practice 03 | Connectors, Bidirectional Comms and Custom MCP"></iframe>
+::html-demo{src="./images/1.html" height="480" title="Enterprise AI in Practice 03 | Connectors, Bidirectional Comms and Custom MCP"}
 
 In the demo video, we open MOI's **Connectors, Channels, and Tools** hub to show how agents seamlessly extend into daily operations:
 

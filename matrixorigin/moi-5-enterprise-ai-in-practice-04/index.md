@@ -35,7 +35,7 @@ translations:
 
 ## 二、视频实景拆解：云端“无菌实验室”与本地“私人机房”自由切换
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1vbyDzhEQ1&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="企业级 AI 落地实战 04｜MOI 云端沙箱与本地算力环境"></iframe>
+::html-demo{src="./images/1.html" height="480" title="企业级 AI 落地实战 04｜MOI 云端沙箱与本地算力环境"}
 
 在视频中，我们进入资源中心的 **Runtime Environments（运行环境）**，带大家看了 MOI 是如何把安全与算力兼顾到极致的：
 

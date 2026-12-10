@@ -35,7 +35,7 @@ In plain English, **what is a Sandbox?** Picture a **fully sealed, sterile labor
 
 ## 2. Live Walkthrough: Switching Seamlessly Between Cloud Labs and Private Hardware
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1zLyUzaERh&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="Enterprise AI in Practice 04 | Cloud Sandboxes and Self-Hosted Compute Runtimes"></iframe>
+::html-demo{src="./images/1.html" height="480" title="Enterprise AI in Practice 04 | Cloud Sandboxes and Self-Hosted Compute Runtimes"}
 
 In the demo video, we navigate to **Runtime Environments** in the Resource Center to see how MOI balances rock-solid security with raw compute power:
 

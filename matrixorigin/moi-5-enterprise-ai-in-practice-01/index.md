@@ -33,7 +33,7 @@ translations:
 
 ## 二、视频实景拆解：走进 MOI 超级智能体工作台
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1woyDzVEki&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="企业级 AI 落地实战 01｜认识能管好成果的 MOI 超级智能体"></iframe>
+::html-demo{src="./images/1.html" height="480" title="企业级 AI 落地实战 01｜认识能管好成果的 MOI 超级智能体"}
 
 在视频中，我们直接打开了 MOI 的真实工作界面，带大家逛了一圈这座“数字员工的现代化办公室”：
 
