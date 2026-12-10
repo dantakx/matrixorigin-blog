@@ -31,7 +31,7 @@ translations:
 
 ## 二、视频实景拆解：登上企业级 AI 的“总指挥塔”
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1BpyDzvE13&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="企业级 AI 落地实战 06｜工作空间总览、成果中心与全流程操作留痕"></iframe>
+::html-demo{src="./images/1.html" height="480" title="企业级 AI 落地实战 06｜工作空间总览、成果中心与全流程操作留痕"}
 
 在视频中，我们以平台管理者的视角，巡检了正在生产运行的英文工作空间：
 
