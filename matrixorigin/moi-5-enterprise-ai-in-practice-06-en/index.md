@@ -31,7 +31,7 @@ MOI eliminates all three risks with an enterprise governance triad: **Workspace 
 
 ## 2. Live Walkthrough: Inside the Enterprise AI Control Tower
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1UByUz2EyT&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="Enterprise AI in Practice 06 | Workspace Overview, Artifacts and Audit Logs"></iframe>
+::html-demo{src="./images/1.html" height="480" title="Enterprise AI in Practice 06 | Workspace Overview, Artifacts and Audit Logs"}
 
 In the demo video, we tour a live production workspace from a platform administrator's vantage point:
 
