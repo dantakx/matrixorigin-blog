@@ -29,7 +29,7 @@ Enterprise AI faces the exact same gap: **raw intelligence is not enough—AI mu
 
 ## 2. Live Walkthrough: Building an Enterprise Customer Success Advisor in 3 Minutes
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1z7yUzcEuy&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="Enterprise AI in Practice 02 | Zero-Code Expert Agents and Reusable Skills"></iframe>
+::html-demo{src="./images/1.html" height="480" title="Enterprise AI in Practice 02 | Zero-Code Expert Agents and Reusable Skills"}
 
 In the demo video, working inside the One-Sentence ML Demo workspace, we build a production-ready AI specialist from scratch:
 

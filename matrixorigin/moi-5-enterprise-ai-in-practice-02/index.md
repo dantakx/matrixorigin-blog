@@ -29,7 +29,7 @@ translations:
 
 ## 二、视频实景拆解：3 分钟打造“企业级客户成功顾问”
 
-<iframe width="100%" height="480" src="https://player.bilibili.com/player.html?bvid=BV1kRyDzCES1&page=1" frameborder="0" scrolling="no" allowfullscreen="true" title="企业级 AI 落地实战 02｜零代码打造专属 AI 专家与技能库"></iframe>
+::html-demo{src="./images/1.html" height="480" title="企业级 AI 落地实战 02｜零代码打造专属 AI 专家与技能库"}
 
 在视频中，我们在 One-Sentence ML Demo 工作空间里，完整演示了从零打造一位专属 AI 专家的全过程：
 
