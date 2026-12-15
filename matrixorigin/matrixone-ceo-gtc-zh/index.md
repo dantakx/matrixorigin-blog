@@ -83,7 +83,7 @@ MatrixOne Intelligence是我们的AI原生数据智能平台。核心思路是�
 
 在NVIDIA AI Factory的架构里，MatrixOne Intelligence目前也承担了重要角色。它能让AI不只是调用大模型生成文本，而是让Agent可以直接查数据库、关联上下文、给出可信赖的业务洞察。
 
-https://matrixorigin.cn/matrixone-intelligence
+https://matrixorigin.cn/moi
 
 ### Memoria：为Agent打造的可信记忆基础设施
 

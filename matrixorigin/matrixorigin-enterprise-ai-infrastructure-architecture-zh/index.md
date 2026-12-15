@@ -187,7 +187,7 @@ App + Database 仍然是企业数字世界的地基。Agent + Context 增加的�
 
 [8] MatrixOrigin. [Astra product architecture](https://www.matrixorigin.io/astra).
 
-[9] MatrixOrigin. [Genesis documentation](https://docs.matrixorigin.cn/moi/en/5.0/introduction/genesis.html).
+[9] MatrixOrigin. [Genesis documentation](https://docs.matrixorigin.cn/moi/zh/5.0/developer/quickstart/genesis/index.html).
 
 [10] Microsoft Learn. [Compensating Transaction pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction). 2026.
 
