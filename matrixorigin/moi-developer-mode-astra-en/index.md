@@ -1,7 +1,7 @@
 ---
 title: "MatrixOne Intelligence launches developer mode: Astra lets you debug agents like software"
 author: MatrixOrigin
-description: "MOI developer mode is live！From a local terminal, developers can ask an agent to query data, import and export files, run existing workflows, create knowledge bases, and add content to them on MOI."
+description: "MOI developer mode is live. From a local terminal, developers can ask an agent to query data, import and export files, run existing workflows, create knowledge bases, and add content to them on MOI."
 tags: ["Product Center"]
 keywords: ["MOI Developer Mode", "Astra", "agent runtime", "MatrixOne Intelligence", "ContextPipe"]
 date: "2026-10-26T17:00:00+08:00"

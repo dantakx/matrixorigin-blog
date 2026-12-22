@@ -1,7 +1,7 @@
 ---
-title: "Enterprise AI in Practice (07): Why Does Your AI Still Hallucinate? Eliminating Fabrication with a Controllable Knowledge Base"
+title: "Enterprise AI in Practice (07): Why Does Your AI Still Hallucinate? Reducing Unsupported Answers with a Controllable Knowledge Base and Verifiable Sources"
 author: MatrixOrigin
-description: "Part 2 opens with a live walkthrough of the MOI Controllable Enterprise Knowledge Base: Smart Segments for transparent chunking, Semantic Config for unified RAG and NL2SQL semantics, and clickable References that eliminate AI hallucinations."
+description: "Part 2 opens with a live walkthrough of the MOI Controllable Enterprise Knowledge Base: Smart Segments for transparent chunking, Semantic Config for unified RAG and NL2SQL semantics, and clickable References that help reduce unsupported answers and let readers verify the sources."
 tags: ["Technical Insights"]
 keywords: ["MOI 5.0", "Knowledge Base", "Smart Segments", "RAG", "AI Hallucination"]
 date: "2026-12-09T17:00:00+08:00"
@@ -19,11 +19,11 @@ translations:
 
 Welcome to Part 2 of *Enterprise AI in Practice*! In Part 1 (Articles 01–06), we saw AI agents shine on the front lines—conversing naturally, executing workflows autonomously, and operating under unified governance. Starting with this installment, we pop the hood and examine the true backbone of production-grade enterprise AI: the **Data Foundation**. Over the next five articles, we will explore how **MatrixOne Intelligence (MOI) 5.0** enables AI to accurately understand your company's documents, operational tables, and complex visual charts.
 
-**Previously & What's New:** In Article 06, we wrapped up Part 1 with the Workspace Overview, Artifacts Center, and end-to-end Audit Logs. Yet the moment executives roll AI out to frontline teams, they hit their first hard wall: *"We uploaded our company policy handbooks—so why is the AI still inventing policies and miscalculating discounts?"* The problem is rarely the LLM's intelligence; it is the "black-box document dump." Today, we step inside MOI's **Controllable Enterprise Knowledge Base** to see how transparent chunking, unified semantics, and clickable citations cure AI hallucinations for good.
+**Previously & What's New:** In Article 06, we wrapped up Part 1 with the Workspace Overview, Artifacts Center, and end-to-end Audit Logs. Yet the moment executives roll AI out to frontline teams, they hit their first hard wall: *"We uploaded our company policy handbooks—so why is the AI still inventing policies and miscalculating discounts?"* The problem is rarely the LLM's intelligence; it is the "black-box document dump." Today, we step inside MOI's **Controllable Enterprise Knowledge Base** to see how transparent chunking, unified semantics, and clickable citations can help reduce unsupported answers.
 
 ## 1. Goodbye "Black-Box Uploads": Turning Dense Handbooks into 11 Controllable Knowledge Cards
 
-::html-demo{src="./images/1.html" height="480" title="Enterprise AI in Practice 07 | Eliminating AI Hallucinations with a Controllable Knowledge Base"}
+::html-demo{src="./images/1.html" height="480" title="Enterprise AI in Practice 07 | Reducing Unsupported Answers with a Controllable Knowledge Base and Verifiable Sources"}
 
 When traditional RAG tools ingest a policy manual, they swallow it whole into an opaque vector store. Business teams have no visibility into which paragraph the AI retrieved, how it interpreted edge cases, or whether an expired promotion is still poisoning live answers.
 
@@ -61,7 +61,7 @@ How does a controllable knowledge base perform under real business pressure?
 
 When the customer success team asks the **Enterprise Customer Success Advisor** for a retention plan targeting high-churn-risk enterprise account **Apex Precision Manufacturing**, the agent doesn't offer generic advice. It pinpoints the exact **SLA escalation response tiers** and **commercial discount approval authority** from those 11 Smart Segments and delivers an action plan strictly aligned with corporate guardrails.
 
-Better still, every response includes clickable **References** cards at the bottom. Even a first-time director can click a citation and jump straight to the exact clause in the original playbook to verify it. Every claim is traceable, every policy is auditable, and confident-sounding fabrications are eliminated at the source.
+The **References** cards below the response let readers trace the answer back to the cited passages. Even a director using AI for the first time can click a citation to check the exact clause in the original playbook.
 
 ## 4. Key Business Takeaways
 

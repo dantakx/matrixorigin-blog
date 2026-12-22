@@ -2,6 +2,43 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "moi-5-2-release",
+      "enabled": true,
+      "order": -20,
+      "variant": "split",
+      "startsAt": "2026-12-14",
+      "endsAt": null,
+      "content": {
+        "zh": {
+          "tag": "产品发布",
+          "date": "2026.12.14",
+          "title": "MatrixOne Intelligence 5.2 发布",
+          "desc": "自然语言创建定时任务，智能体对话与知识库问答升级",
+          "cta": "阅读发布公告"
+        },
+        "en": {
+          "tag": "Product Launch",
+          "date": "Dec 14, 2026",
+          "title": "MatrixOne Intelligence 5.2 Is Here",
+          "desc": "Schedule Tasks in Chat, Search Past Chats and Check Sources",
+          "cta": "Read the announcement"
+        }
+      },
+      "image": {
+        "desktop": "/content/homepage/images/moi5-waitlist.jpg",
+        "alt": {
+          "zh": "MatrixOne Intelligence 将企业数据连接到 AI 工作流",
+          "en": "MatrixOne Intelligence connects enterprise data to AI workflows"
+        },
+        "objectPosition": "center"
+      },
+      "destination": {
+        "kind": "blog",
+        "zh": "/blog/moi-5-2-release",
+        "en": "/blog/moi-5-2-release-en"
+      }
+    },
+    {
       "id": "moi-5-ga-launch",
       "enabled": true,
       "order": -10,
@@ -195,7 +232,7 @@
     },
     {
       "id": "matrixnext-2026",
-      "enabled": true,
+      "enabled": false,
       "order": 0,
       "variant": "split",
       "startsAt": "2026-09-01",
