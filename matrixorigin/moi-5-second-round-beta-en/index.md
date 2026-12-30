@@ -2,13 +2,13 @@
 title: "Join the MOI 5.0 Second-Round Public Beta — Unlock More Benefits"
 author: MatrixOrigin
 description: "MatrixOne Intelligence 5.0 is officially opening its second round of public beta, featuring new direct document and email ingestion capabilities — come try it out with your real business needs!"
-tags: ["News"]
+tags: ["Product Center"]
 keywords: ["MOI 5.0", "Public Beta", "Enterprise AI Infrastructure", "MatrixOne Intelligence", "Credits"]
 date: "2026-10-23T17:00:00+08:00"
 publishTime: "2026-10-23T17:00:00+08:00"
 image:
-  "1": "/images/blog-covers/news.png"
-  "235": "/images/blog-covers/news.png"
+  "1": "/images/blog-covers/product.png"
+  "235": "/images/blog-covers/product.png"
 lang: en
 status: published
 translations:

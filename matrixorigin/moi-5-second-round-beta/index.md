@@ -2,13 +2,13 @@
 title: "MOI 5.0 开启第二批公测，解锁更多福利"
 author: MatrixOrigin
 description: "MatrixOne Intelligence 5.0 正式开启第二批公测，新增的文档与邮件直接读入能力，欢迎带着真实的业务需求来体验。"
-tags: ["新闻"]
+tags: ["产品中心"]
 keywords: ["MOI 5.0", "第二批公测", "企业 AI 基础设施", "MatrixOne Intelligence", "Credit"]
 date: "2026-10-23T17:00:00+08:00"
 publishTime: "2026-10-23T17:00:00+08:00"
 image:
-  "1": "/images/blog-covers/news.png"
-  "235": "/images/blog-covers/news.png"
+  "1": "/images/blog-covers/product.png"
+  "235": "/images/blog-covers/product.png"
 lang: zh
 status: published
 translations:

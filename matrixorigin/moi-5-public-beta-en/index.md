@@ -2,13 +2,13 @@
 title: "MOI 5.0 Public Beta Is Now Live | GLM 5.3 & Kimi K3 Free for 6 Hours Tomorrow"
 author: MatrixOrigin
 description: "MOI 5.0 public beta is now live for all users. On November 5, Genesis offers GLM 5.3 and Kimi K3 free for six hours, and four perks — activation, feedback, tasks, and referrals — remain open."
-tags: ["News"]
+tags: ["Product Center"]
 keywords: ["MOI 5.0", "Public Beta", "Genesis", "GLM 5.3", "Kimi K3"]
 date: "2026-11-04T17:00:00+08:00"
 publishTime: "2026-11-04T17:00:00+08:00"
 image:
-  "1": "/images/blog-covers/news.png"
-  "235": "/images/blog-covers/news.png"
+  "1": "/images/blog-covers/product.png"
+  "235": "/images/blog-covers/product.png"
 lang: en
 status: published
 translations:

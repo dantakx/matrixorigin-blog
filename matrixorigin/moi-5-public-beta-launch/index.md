@@ -2,13 +2,13 @@
 title: "从企业数据到智能体生产力：MOI 5.0 正式开启首批公测"
 author: MatrixOrigin
 description: "MatrixOne Intelligence 5.0 正式开启首批公测，提供 MatrixOne 云数据库、Genesis 模型服务和 AI Studio。"
-tags: ["新闻", "MOI", "MatrixOne", "Genesis", "AI Agent"]
+tags: ["产品中心", "MOI", "MatrixOne", "Genesis", "AI Agent"]
 keywords: ["MatrixOne Intelligence", "MOI 5.0", "MatrixOne", "Genesis", "AI Studio", "企业智能体"]
 date: "2026-09-07T09:00:00+08:00"
 publishTime: "2026-09-07T09:00:00+08:00"
 image:
-  "1": "/images/blog-covers/news.png"
-  "235": "/images/blog-covers/news.png"
+  "1": "/images/blog-covers/product.png"
+  "235": "/images/blog-covers/product.png"
 lang: zh
 status: published
 ---

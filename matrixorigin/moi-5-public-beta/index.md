@@ -2,13 +2,13 @@
 title: "MOI 5.0 正式开放公测｜明天 GLM 5.3、Kimi K3 免费用 6 小时"
 author: MatrixOrigin
 description: "MOI 5.0 正式开放公测，面向所有用户开放体验；11 月 5 日 Genesis 免费开放 GLM 5.3 与 Kimi K3 六小时，注册激活、有效反馈、平台任务与邀请好友四项福利继续。"
-tags: ["新闻"]
+tags: ["产品中心"]
 keywords: ["MOI 5.0", "公测", "Genesis", "GLM 5.3", "Kimi K3"]
 date: "2026-11-04T17:00:00+08:00"
 publishTime: "2026-11-04T17:00:00+08:00"
 image:
-  "1": "/images/blog-covers/news.png"
-  "235": "/images/blog-covers/news.png"
+  "1": "/images/blog-covers/product.png"
+  "235": "/images/blog-covers/product.png"
 lang: zh
 status: published
 translations:
