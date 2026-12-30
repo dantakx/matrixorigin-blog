@@ -2,7 +2,7 @@
 title: "MatrixOrigin's Wang Long Named Trendsetter of the Year: Delivering Sustained Value with AI in Real-World Business"
 author: MatrixOrigin
 description: "At the 9th Golden Ape Big Data Industry Development Forum and AI Data Infra Annual Trend Forum 2026 in Shanghai, MatrixOrigin founder and CEO Wang Long was named Trendsetter of the Year. He shares how AI can enter real business operations and deliver sustained value, from unified data architecture to enterprise-grade AI infrastructure and measuring AI by completed work."
-tags: ["['News']"]
+tags: ["News"]
 keywords: ["Golden Ape Award", "Trendsetter of the Year", "Wang Long", "MatrixOrigin", "Enterprise AI Infrastructure"]
 date: "2026-12-24T17:00:00+08:00"
 publishTime: "2026-12-24T17:00:00+08:00"
