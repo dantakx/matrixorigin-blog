@@ -2,13 +2,13 @@
 title: "Genesis Launch | Limited-Time Offers: Kimi K3.1 Pro Free Access, a ¥10,000 First Top-Up, and Selected Models as Low as 30% of Standard Price"
 author: MatrixOrigin
 description: "The Genesis launch brings two model updates: DeepSeek V4.1 Flash upgraded to the 1214 release and five Doubao Seedance video-generation models now available. Limited-time offers: two hours of free Kimi K3.1 Pro access on December 22, 19:00–21:00, plus selected models as low as 30% of standard price with a first top-up of ¥10,000, and four Credit perks worth up to 7,700 Credits."
-tags: ["News"]
+tags: ["Product Center"]
 keywords: ["Genesis", "Kimi K3.1 Pro", "DeepSeek V4.1 Flash", "Doubao Seedance", "Limited-Time Offers"]
 date: "2026-12-21T17:00:00+08:00"
 publishTime: "2026-12-21T17:00:00+08:00"
 image:
-  "1": "/images/blog-covers/news.png"
-  "235": "/images/blog-covers/news.png"
+  "1": "/images/blog-covers/product.png"
+  "235": "/images/blog-covers/product.png"
 lang: en
 status: published
 translations:

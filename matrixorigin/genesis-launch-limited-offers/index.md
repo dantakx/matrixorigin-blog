@@ -2,13 +2,13 @@
 title: "Genesis 上新｜限时福利：Kimi K3.1 Pro 限免，首充满 1 万元，指定模型消费低至 3 折"
 author: MatrixOrigin
 description: "Genesis 上新：DeepSeek V4.1 Flash 更新至 1214 版，豆包 Seedance 系列 5 款视频生成模型上线。限时福利：12 月 22 日 19:00–21:00 Kimi K3.1 Pro 免费体验 2 小时，首充满 1 万元指定模型消费低至 3 折，另有四项 Credit 福利最高可得 7,700 Credit。"
-tags: ["新闻"]
+tags: ["产品中心"]
 keywords: ["Genesis", "Kimi K3.1 Pro", "DeepSeek V4.1 Flash", "豆包 Seedance", "限时福利"]
 date: "2026-12-21T17:00:00+08:00"
 publishTime: "2026-12-21T17:00:00+08:00"
 image:
-  "1": "/images/blog-covers/news.png"
-  "235": "/images/blog-covers/news.png"
+  "1": "/images/blog-covers/product.png"
+  "235": "/images/blog-covers/product.png"
 lang: zh
 status: published
 translations:

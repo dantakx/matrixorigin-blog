@@ -2,13 +2,13 @@
 title: "MatrixOne Intelligence 5.2 发布｜自然语言创建定时任务，智能体对话与知识库问答升级"
 author: MatrixOrigin
 description: "MatrixOne Intelligence 5.2 正式发布：支持通过自然语言创建定时任务，新增对话历史搜索、追问建议与待确认标识，多文档知识库问答提速；12 月 14 日 19:00–23:00 Kimi K3.1 Pro 限时免费体验 4 小时，四项 Credit 福利同步开放。"
-tags: ["新闻"]
+tags: ["产品中心"]
 keywords: ["MOI 5.2", "Kimi K3.1 Pro", "定时任务", "对话历史搜索", "知识库问答"]
 date: "2026-12-14T17:00:00+08:00"
 publishTime: "2026-12-14T17:00:00+08:00"
 image:
-  "1": "/images/blog-covers/news.png"
-  "235": "/images/blog-covers/news.png"
+  "1": "/images/blog-covers/product.png"
+  "235": "/images/blog-covers/product.png"
 lang: zh
 status: published
 translations:

@@ -2,13 +2,13 @@
 title: "MatrixOne Intelligence 5.2 Is Here | Schedule Tasks in Chat, Search Past Chats and Check Sources"
 author: MatrixOrigin
 description: "MatrixOne Intelligence 5.2 is now available: schedule recurring tasks in natural language, search past conversations, get follow-up suggestions, and faster multi-document answers with verifiable sources. Kimi K3.1 Pro is free for 4 hours on December 14, 7–11 PM Beijing time, and four credit perks remain open."
-tags: ["News"]
+tags: ["Product Center"]
 keywords: ["MOI 5.2", "Kimi K3.1 Pro", "Scheduled Tasks", "Chat History Search", "Knowledge Base Q&A"]
 date: "2026-12-14T17:00:00+08:00"
 publishTime: "2026-12-14T17:00:00+08:00"
 image:
-  "1": "/images/blog-covers/news.png"
-  "235": "/images/blog-covers/news.png"
+  "1": "/images/blog-covers/product.png"
+  "235": "/images/blog-covers/product.png"
 lang: en
 status: published
 translations:
